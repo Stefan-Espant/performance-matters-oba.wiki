@@ -12,4 +12,4 @@ Hier vindt je hoe het proces is verlopen ⬇️
 
 
 
-
+[📝 Samenwerken](https://github.com/Stefan-Espant/performance-matters-oba/wiki/📝-Samenwerken)
