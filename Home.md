@@ -12,4 +12,4 @@ Hier vindt je hoe het proces is verlopen ⬇️
 * [6. Code/ design review & Feedback ✅ ](https://github.com/Stefan-Espant/performance-matters-oba/wiki/6.-Code-design-Review-&-Feedback✅)
 
 
-* [7. Daily Log 📝](https://github.com/Stefan-Espant/performance-matters-oba/wiki/Daily-Log)
+* [7. Daily Log 📝](https://github.com/Stefan-Espant/performance-matters-oba/wiki/7.Daily-Log📝)
