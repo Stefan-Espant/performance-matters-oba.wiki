@@ -1,3 +1,15 @@
+# Index 
+
+### Analyseren
+
+### Ontwerpen
+
+### Bouwen
+
+### Integreren
+
+### Testen
+
 # Week 1.
 
 ## maandag 17 april 2023
