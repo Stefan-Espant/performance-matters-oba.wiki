@@ -1,14 +1,14 @@
 # Index 
 
-### Analyseren
+## Analyseren
 
-### Ontwerpen
+## Ontwerpen
 
-### Bouwen
+## Bouwen
 
-### Integreren
+## Integreren
 
-### Testen
+## Testen
 
 # Week 1.
 
