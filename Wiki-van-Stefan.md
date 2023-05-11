@@ -38,7 +38,16 @@ Het bouwen heeft het grootste aandeel van dit project. Ik was verantwoordelijk v
 
 ### detailpagina
 
+De detailpagina bevat een afbeelding van het boek, een aantal details en een samenvatting waar het boek overgaat. 
+Onderaan staat een link waar het boek/exemplaar gereserveerd kan worden.
 
+<img width="960" alt="Schermafbeelding 2023-05-11 om 13 50 52" src="https://github.com/Stefan-Espant/performance-matters-oba/assets/89298385/d0cc6f64-1324-4a45-abca-3134773bf806">
+
+### Reserveringspagina
+
+De reserveringspagina biedt de functie om een reservering te plaatsen op de API. De gebruiker hoeft zelf alleen de datum van afhalen in te vullen 
+
+<img width="1182" alt="Schermafbeelding 2023-05-11 om 13 53 19" src="https://github.com/Stefan-Espant/performance-matters-oba/assets/89298385/36d87ce5-eab5-4d76-95ff-3de782313f67">
 
 ## Integreren
 
