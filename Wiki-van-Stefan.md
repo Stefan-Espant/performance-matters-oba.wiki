@@ -45,9 +45,44 @@ Onderaan staat een link waar het boek/exemplaar gereserveerd kan worden.
 
 ### Reserveringspagina
 
-De reserveringspagina biedt de functie om een reservering te plaatsen op de API. De gebruiker hoeft zelf alleen de datum van afhalen in te vullen 
+De reserveringspagina biedt de functie om een reservering te plaatsen op de API. De gebruiker hoeft zelf alleen de datum van afhalen in te vullen en de voornaam. Het id van het exemplaar wordt onder water meegestuurd naar de API hoeft verder niets aan te pas te komen. Na het reserveren wordt de gebruiker doorgestuurd naar een succes pagina.
 
-<img width="1182" alt="Schermafbeelding 2023-05-11 om 13 53 19" src="https://github.com/Stefan-Espant/performance-matters-oba/assets/89298385/36d87ce5-eab5-4d76-95ff-3de782313f67">
+```html
+
+<form class="form-reservate" action="/reserveren" method="post">
+  <fieldset>
+    <legend>Persoonlijke gegevens</legend>
+      <pre>
+        <label for="obaId" hidden>oba ID nummer</label>
+	  <input
+            required
+            hidden
+            id="obaId"
+            type="text"
+            name="obaId"
+            value="<%= results[0].id %>"/>
+       </pre>
+       <label for="userName">Wat is uw voornaam?</label>
+         <input required id="userName" type="text" name="userName"
+          value="<%= locals.reservations?.userName ?? '' %>" />
+       <label for="date">Wanneer wilt u een boek lenen?</label>
+        <input required id="date" type="date" name="date" value="<%= locals.reservations?.date ?? '' %>" />
+      <button class="form-button-submit" type="submit" value="reserveren">
+        reserveren
+      </button>
+    </fieldset>
+  </form>
+```
+
+<img width="960" alt="Schermafbeelding 2023-05-11 om 13 53 19" src="https://github.com/Stefan-Espant/performance-matters-oba/assets/89298385/36d87ce5-eab5-4d76-95ff-3de782313f67">
+
+<img width="960" alt="Schermafbeelding 2023-05-11 om 13 59 24" src="https://github.com/Stefan-Espant/performance-matters-oba/assets/89298385/138c8e2b-f9fa-4f35-b615-1080c24784eb">
+
+### Vestigingen
+
+Ook heb ik een pagina gebouwd die een overzicht biedt van alle oba vestigingen in Amsterdam 
+
+<img width="960" alt="Schermafbeelding 2023-05-11 om 14 01 53" src="https://github.com/Stefan-Espant/performance-matters-oba/assets/89298385/3d81ee19-ab40-4f55-89df-510b19dc32f7">
 
 ## Integreren
 
