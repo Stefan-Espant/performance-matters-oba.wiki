@@ -39,7 +39,24 @@ Het bouwen heeft het grootste aandeel van dit project. Ik was verantwoordelijk v
 ### detailpagina
 
 De detailpagina bevat een afbeelding van het boek, een aantal details en een samenvatting waar het boek overgaat. 
-Onderaan staat een link waar het boek/exemplaar gereserveerd kan worden.
+Onderaan staat een link waar het boek/exemplaar gereserveerd kan worden. Op de detailpagina heb ik voor de layout geen gebruik gemaakt van flexbox maar van grid:
+
+```css
+.item {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: var(--u-default);
+}
+
+@media (min-width: 35em) {
+    .item {
+        grid-template-columns: 3fr 5fr;
+    }
+}
+
+```
+
+Eerst werd ik niet heel warm van binnen over het feit dat een mens bepaald hoe een layout eruit moet zien in een browser waar die geen controle over heeft, maar het bewees het tegendeel. Ik ben erg enthousiast geworden om het vaker te gaan gebruiken. Het is wel een fijne manier zo blijkt.
 
 <img width="960" alt="Schermafbeelding 2023-05-11 om 13 50 52" src="https://github.com/Stefan-Espant/performance-matters-oba/assets/89298385/d0cc6f64-1324-4a45-abca-3134773bf806">
 
@@ -80,7 +97,38 @@ De reserveringspagina biedt de functie om een reservering te plaatsen op de API.
 
 ### Vestigingen
 
-Ook heb ik een pagina gebouwd die een overzicht biedt van alle oba vestigingen in Amsterdam 
+Ook heb ik een pagina gebouwd die een overzicht biedt van alle oba vestigingen in Amsterdam. Ook voor deze pagina heb ik gebruik gemaakt van `display: grid`:
+
+Op mobiel:
+```css
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+```
+Op grotere schermen:
+```css
+@media (min-width: 30em) {
+    .locations {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1.5fr;
+    }
+}
+
+@media (min-width: 48em) {
+    .locations {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1.5fr;
+    }
+}
+
+@media (min-width: 64em) {
+    .locations {
+        width: 60.75em;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1.5fr;
+    }
+}
+```
 
 <img width="960" alt="Schermafbeelding 2023-05-11 om 14 01 53" src="https://github.com/Stefan-Espant/performance-matters-oba/assets/89298385/3d81ee19-ab40-4f55-89df-510b19dc32f7">
 
@@ -88,7 +136,7 @@ Ook heb ik een pagina gebouwd die een overzicht biedt van alle oba vestigingen i
 
 Voor het correct uploaden van onze code was ik verantwoordelijk voor het mergen en de pull request van iedereen. 
 
-
+<img width="487" alt="Schermafbeelding 2023-05-11 om 14 19 38" src="https://github.com/Stefan-Espant/performance-matters-oba/assets/89298385/979b89bb-a9db-493d-bb19-83f81cbf4b9c">
 
 ## Testen
 
