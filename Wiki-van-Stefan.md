@@ -86,6 +86,8 @@ Ook heb ik een pagina gebouwd die een overzicht biedt van alle oba vestigingen i
 
 ## Integreren
 
+Voor het correct uploaden van onze code was ik verantwoordelijk voor het mergen en de pull request van iedereen. 
+
 
 
 ## Testen
