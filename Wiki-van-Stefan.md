@@ -8,6 +8,8 @@ Ik nam zelf de rollen van testen en het beheren van onze media kanalen op mij. P
 
 Tevens maakten we regels om met elkaar rekening te houden. Bijvoorbeeld het aanwezig zijn op collegedagen en religieuzen redenen. Zoals Eid op vrijdag 21 april. Het handhaven van die afspraken is goed gelukt.
 
+<img width="960" alt="Schermafbeelding 2023-06-19 om 00 48 54" src="https://github.com/Stefan-Espant/performance-matters-oba/assets/89298385/968cc7c0-7c0b-4fd6-b6ac-510565801877">
+
 <img width="788" alt="Schermafbeelding 2023-05-11 om 12 30 21" src="https://github.com/Stefan-Espant/performance-matters-oba/assets/89298385/5184495d-123e-4506-bca7-508134fff25a">
 
 [Bekijk het miro bord](https://miro.com/app/board/uXjVMSEcTuc=/)
